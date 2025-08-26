@@ -1,7 +1,13 @@
 "use client";
 import { FaGithub, FaLinkedin, FaEnvelope, FaArrowUp } from "react-icons/fa";
+import { Anton } from 'next/font/google'
 
-export default function Footer({ anton }) {
+const anton = Anton({
+  subsets: ["latin"],
+  weight: "400",
+});
+
+export default function Footer() {
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: "smooth" });
   };

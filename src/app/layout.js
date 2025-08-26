@@ -2,6 +2,7 @@ import "./globals.css";
 import { Anton } from "next/font/google";
 import { Geist, Geist_Mono } from "next/font/google";
 import Footer from "./components/footer";
+import Navbar from "./components/navbar";
 
 // Anton font
 const anton = Anton({ subsets: ["latin"], weight: "400" });
@@ -26,10 +27,15 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body
-      >
-     {children}
-     <Footer anton={anton} />
+     <body className="min-h-screen flex flex-col">
+        {/* Navbar at top */}
+        <Navbar />
+
+        {/* Page Content */}
+        <main className="flex-1">{children}</main>
+
+        {/* Footer at bottom */}
+        <Footer />
       </body>
     </html>
   );
