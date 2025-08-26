@@ -27,7 +27,7 @@ export default function Footer() {
         {/* Right Section Social Links */}
         <div className="flex space-x-6 mt-4 md:mt-0">
           <a
-            href="https://github.com/your-username"
+            href="https://github.com/PurvaFatima"
             target="_blank"
             rel="noopener noreferrer"
             className="hover:text-gray-400"
@@ -35,7 +35,7 @@ export default function Footer() {
             <FaGithub size={24} />
           </a>
           <a
-            href="https://linkedin.com/in/your-linkedin"
+            href="https://www.linkedin.com/in/purva-fatima-88b128287"
             target="_blank"
             rel="noopener noreferrer"
             className="hover:text-gray-400"
@@ -43,7 +43,7 @@ export default function Footer() {
             <FaLinkedin size={24} />
           </a>
           <a
-            href="mailto:your-email@example.com"
+            href="mailto:Purvafatima@gmail.com"
             className="hover:text-gray-400"
           >
             <FaEnvelope size={24} />

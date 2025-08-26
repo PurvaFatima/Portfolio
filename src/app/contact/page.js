@@ -142,10 +142,10 @@ export default function Contact() {
             <p className="text-muted-foreground text-center">
               You can also reach me directly at{" "}
               <a 
-                href="mailto:contact@example.com" 
+                href="mailto:Purvafatima@gmail.com" 
                 className="text-pink-500 hover:underline"
               >
-                contact@example.com
+                Purvafatima@gmail.com
               </a>
             </p>
           </CardFooter>
